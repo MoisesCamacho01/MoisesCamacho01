@@ -18,7 +18,7 @@ El proyecto busca proporcionar una estructura inicial reutilizable para desarrol
 
 **Tecnologías utilizadas:**
 
-`TypeScript` · `Fastify` · `Node.js` · `API REST`
+`TypeScript` · `Fastify` · `Node.js` · `API REST`, `VIBECODER`
 
 [Explorar el repositorio →](https://github.com/MoisesCamacho01/template-fastify)
 
